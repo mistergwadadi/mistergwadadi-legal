@@ -1,18 +1,6 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "days": {
-  "2026-11-29": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-11-29/horoscope.mp4",
-    "caption": "Le classement astro du jour (29/11) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "mot_kreol": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-11-29/mot_kreol.mp4",
-    "caption": "Ti kou kreyol du jour : Pwason=poisson, Kann=canne à sucre, Maten=matin, Aswè=soir. Tu en connaissais combien ? #creole #kreyol #guadeloupe #martinique #apprendrelecreole #antilles #gwada",
-    "title": "Ti kou kreyol — Pwason, Kann..."
-   }
-  },
   "2026-11-30": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-11-30/horoscope.mp4",
@@ -96,6 +84,18 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-09/horoscope.mp4",
     "caption": "Le classement astro du jour (09/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   }
+  },
+  "2026-12-10": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-10/horoscope.mp4",
+    "caption": "Le classement astro du jour (10/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   },
+   "manga": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-10/manga.mp4",
+    "caption": "Nouveaux animes de la semaine : Fool Night, Takopii no Genzai: Arigatou, Mata Ashita, Spirit Circle... Tu commences lequel ? #anime #nouveauteanime #animetiktok #otaku",
+    "title": "Nouveaux animes de la semaine"
    }
   }
  }
