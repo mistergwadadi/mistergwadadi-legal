@@ -1,18 +1,16 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "days": {
-  "2026-11-30": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-11-30/horoscope.mp4",
-    "caption": "Le classement astro du jour (30/11) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   }
-  },
   "2026-12-01": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-01/horoscope.mp4",
     "caption": "Le classement astro du jour (01/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   },
+   "actu": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-01/actu.mp4",
+    "caption": "L'actu Antilles & Monde du 01/12 : Simulation séisme Martinique, Une saison cyclonique calme, Kalash mis en liberté à Martinique, Manuel Bompard sur l'accord... Mo kreyol : An ka vin = j'arrive. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+    "title": "L'actu Antilles & Monde du 01/12"
    }
   },
   "2026-12-02": {
@@ -96,6 +94,13 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-10/manga.mp4",
     "caption": "Nouveaux animes de la semaine : Fool Night, Takopii no Genzai: Arigatou, Mata Ashita, Spirit Circle... Tu commences lequel ? #anime #nouveauteanime #animetiktok #otaku",
     "title": "Nouveaux animes de la semaine"
+   }
+  },
+  "2026-12-11": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-11/horoscope.mp4",
+    "caption": "Le classement astro du jour (11/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
    }
   }
  }
