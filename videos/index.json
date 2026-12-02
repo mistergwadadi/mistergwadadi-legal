@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "days": {
-  "2026-12-01": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-01/horoscope.mp4",
-    "caption": "Le classement astro du jour (01/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "actu": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-01/actu.mp4",
-    "caption": "L'actu Antilles & Monde du 01/12 : Simulation séisme Martinique, Une saison cyclonique calme, Kalash mis en liberté à Martinique, Manuel Bompard sur l'accord... Mo kreyol : An ka vin = j'arrive. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
-    "title": "L'actu Antilles & Monde du 01/12"
-   }
-  },
   "2026-12-02": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-02/horoscope.mp4",
@@ -28,8 +16,8 @@
    },
    "manga": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-03/manga.mp4",
-    "caption": "L'histoire de The Martial Genius Who Remembers Everything en 1 minute ! Penses-tu que So-un Jin pourra réussir sans talent martial grâce à sa mémoire ? #manga #mangatiktok #histoire #otaku",
-    "title": "L'histoire de The Martial Genius Who Remembers Everything"
+    "caption": "L'histoire de Eleceed en 1 minute ! Pensez-vous que cette équipe improbable peut vraiment changer le monde ? #manga #mangatiktok #histoire #otaku",
+    "title": "L'histoire de Eleceed"
    }
   },
   "2026-12-04": {
@@ -101,6 +89,18 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-11/horoscope.mp4",
     "caption": "Le classement astro du jour (11/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   }
+  },
+  "2026-12-12": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/horoscope.mp4",
+    "caption": "Le classement astro du jour (12/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   },
+   "jeux": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/jeux.mp4",
+    "caption": "4 astuces pour mieux jouer a Loop Hero ! Quelle combinaison de terrain préfères-tu utiliser pour survivre le plus longtemps ? #jeuxvideo #astuces #gaming #tips",
+    "title": "Astuces : Loop Hero"
    }
   }
  }
