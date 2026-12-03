@@ -1,13 +1,6 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "days": {
-  "2026-12-02": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-02/horoscope.mp4",
-    "caption": "Le classement astro du jour (02/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   }
-  },
   "2026-12-03": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-03/horoscope.mp4",
@@ -101,6 +94,18 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/jeux.mp4",
     "caption": "4 astuces pour mieux jouer a Loop Hero ! Quelle combinaison de terrain préfères-tu utiliser pour survivre le plus longtemps ? #jeuxvideo #astuces #gaming #tips",
     "title": "Astuces : Loop Hero"
+   }
+  },
+  "2026-12-13": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-13/horoscope.mp4",
+    "caption": "Le classement astro du jour (13/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   },
+   "mot_kreol": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-13/mot_kreol.mp4",
+    "caption": "Ti kou kreyol du jour : Gadé=regarder, Byen=bien, Chalè=chaleur, Dous=doux, sucré. Tu en connaissais combien ? #creole #kreyol #guadeloupe #martinique #apprendrelecreole #antilles #gwada",
+    "title": "Ti kou kreyol — Gadé, Byen..."
    }
   }
  }
