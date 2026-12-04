@@ -1,23 +1,16 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "days": {
-  "2026-12-03": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-03/horoscope.mp4",
-    "caption": "Le classement astro du jour (03/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "manga": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-03/manga.mp4",
-    "caption": "L'histoire de Eleceed en 1 minute ! Pensez-vous que cette équipe improbable peut vraiment changer le monde ? #manga #mangatiktok #histoire #otaku",
-    "title": "L'histoire de Eleceed"
-   }
-  },
   "2026-12-04": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/horoscope.mp4",
     "caption": "Le classement astro du jour (04/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   },
+   "actu": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/actu.mp4",
+    "caption": "L'actu Antilles & Monde du 04/12 : RSP Martinique sauve des animaux errants, Saint-Kitts-et-Nevis : zone sans impôts, AFD renforce son soutien Outre-mer, Incendie nucléaire russe : cinq morts... Mo kreyol : Kaz = maison. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+    "title": "L'actu Antilles & Monde du 04/12"
    }
   },
   "2026-12-05": {
@@ -28,8 +21,8 @@
    },
    "jeux": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/jeux.mp4",
-    "caption": "4 astuces pour mieux jouer a Aperture Desk Job ! Tu as testé le jeu sur ton bureau ou uniquement en ligne ? #jeuxvideo #astuces #gaming #tips",
-    "title": "Astuces : Aperture Desk Job"
+    "caption": "4 astuces pour mieux jouer a Little Nightmares II ! Quel est ton meilleur moyen de survivre avec l'IA Six dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
+    "title": "Astuces : Little Nightmares II"
    }
   },
   "2026-12-06": {
@@ -106,6 +99,13 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-13/mot_kreol.mp4",
     "caption": "Ti kou kreyol du jour : Gadé=regarder, Byen=bien, Chalè=chaleur, Dous=doux, sucré. Tu en connaissais combien ? #creole #kreyol #guadeloupe #martinique #apprendrelecreole #antilles #gwada",
     "title": "Ti kou kreyol — Gadé, Byen..."
+   }
+  },
+  "2026-12-14": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-14/horoscope.mp4",
+    "caption": "Le classement astro du jour (14/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
    }
   }
  }
