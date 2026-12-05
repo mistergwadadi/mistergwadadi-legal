@@ -1,15 +1,15 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "videos": {
   "horoscope": {
-   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/horoscope.mp4",
-   "caption": "Le classement astro du jour (04/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/horoscope.mp4",
+   "caption": "Le classement astro du jour (05/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
    "title": ""
   },
-  "actu": {
-   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/actu.mp4",
-   "caption": "L'actu Antilles & Monde du 04/12 : RSP Martinique sauve des animaux errants, Saint-Kitts-et-Nevis : zone sans impôts, AFD renforce son soutien Outre-mer, Incendie nucléaire russe : cinq morts... Mo kreyol : Kaz = maison. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
-   "title": "L'actu Antilles & Monde du 04/12"
+  "jeux": {
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/jeux.mp4",
+   "caption": "4 astuces pour mieux jouer a Little Nightmares II ! Quel est ton meilleur moyen de survivre avec l'IA Six dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
+   "title": "Astuces : Little Nightmares II"
   }
  }
 }

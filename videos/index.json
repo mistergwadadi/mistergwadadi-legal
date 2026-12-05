@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "days": {
-  "2026-12-04": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/horoscope.mp4",
-    "caption": "Le classement astro du jour (04/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "actu": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-04/actu.mp4",
-    "caption": "L'actu Antilles & Monde du 04/12 : RSP Martinique sauve des animaux errants, Saint-Kitts-et-Nevis : zone sans impôts, AFD renforce son soutien Outre-mer, Incendie nucléaire russe : cinq morts... Mo kreyol : Kaz = maison. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
-    "title": "L'actu Antilles & Monde du 04/12"
-   }
-  },
   "2026-12-05": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/horoscope.mp4",
@@ -105,6 +93,13 @@
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-14/horoscope.mp4",
     "caption": "Le classement astro du jour (14/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   }
+  },
+  "2026-12-15": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/horoscope.mp4",
+    "caption": "Le classement astro du jour (15/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
    }
   }
