@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "days": {
-  "2026-12-05": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/horoscope.mp4",
-    "caption": "Le classement astro du jour (05/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "jeux": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/jeux.mp4",
-    "caption": "4 astuces pour mieux jouer a Little Nightmares II ! Quel est ton meilleur moyen de survivre avec l'IA Six dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
-    "title": "Astuces : Little Nightmares II"
-   }
-  },
   "2026-12-06": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-06/horoscope.mp4",
@@ -100,6 +88,13 @@
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/horoscope.mp4",
     "caption": "Le classement astro du jour (15/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   }
+  },
+  "2026-12-16": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-16/horoscope.mp4",
+    "caption": "Le classement astro du jour (16/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
    }
   }

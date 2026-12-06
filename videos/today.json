@@ -1,15 +1,15 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "videos": {
   "horoscope": {
-   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/horoscope.mp4",
-   "caption": "Le classement astro du jour (05/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-06/horoscope.mp4",
+   "caption": "Le classement astro du jour (06/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
    "title": ""
   },
-  "jeux": {
-   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-05/jeux.mp4",
-   "caption": "4 astuces pour mieux jouer a Little Nightmares II ! Quel est ton meilleur moyen de survivre avec l'IA Six dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
-   "title": "Astuces : Little Nightmares II"
+  "mot_kreol": {
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-06/mot_kreol.mp4",
+   "caption": "Ti kou kreyol du jour : Chalè=chaleur, Dous=doux, sucré, Pwason=poisson, Kann=canne à sucre. Tu en connaissais combien ? #creole #kreyol #guadeloupe #martinique #apprendrelecreole #antilles #gwada",
+   "title": "Ti kou kreyol — Chalè, Dous..."
   }
  }
 }
