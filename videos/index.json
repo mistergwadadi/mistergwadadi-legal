@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "days": {
-  "2026-12-07": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-07/horoscope.mp4",
-    "caption": "Le classement astro du jour (07/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   }
-  },
   "2026-12-08": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-08/horoscope.mp4",
     "caption": "Le classement astro du jour (08/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   },
+   "actu": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-08/actu.mp4",
+    "caption": "L'actu Antilles & Monde du 08/12 : Arnaques sur les réseaux sociaux en Martinique, Martinique : pertes animales élevages, Guadeloupe : activités hospitalières reprennent, Michel Bosio et Vincent Bolloré... Mo kreyol : Manjé = manger, nourriture. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+    "title": "L'actu Antilles & Monde du 08/12"
    }
   },
   "2026-12-09": {
@@ -96,6 +94,13 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-17/manga.mp4",
     "caption": "L'histoire de The Reborn Young Lord is an Assassin en 1 minute ! Pense-tu que le frère de Cyan finira par regretter sa trahison ? #manga #mangatiktok #histoire #otaku",
     "title": "L'histoire de The Reborn Young Lord is an Assassin"
+   }
+  },
+  "2026-12-18": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-18/horoscope.mp4",
+    "caption": "Le classement astro du jour (18/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
    }
   }
  }
