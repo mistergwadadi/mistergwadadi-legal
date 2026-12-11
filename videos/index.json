@@ -1,23 +1,16 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "days": {
-  "2026-12-10": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-10/horoscope.mp4",
-    "caption": "Le classement astro du jour (10/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "manga": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-10/manga.mp4",
-    "caption": "L'histoire de Pick Me Up en 1 minute ! Est-ce que vous pensez qu'un personnage de jeu vidéo peut vraiment battre son créateur ? #manga #mangatiktok #histoire #otaku",
-    "title": "L'histoire de Pick Me Up"
-   }
-  },
   "2026-12-11": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-11/horoscope.mp4",
     "caption": "Le classement astro du jour (11/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   },
+   "actu": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-11/actu.mp4",
+    "caption": "L'actu Antilles & Monde du 11/12 : Visite Macron annule les foulées, Le Café Papier ferme à Jarry, VIDEO. En Martinique, entre flambée des prix et baisse de la consommation, près de 500 entreprises en liquidation judiciaire, Ile-de-France éprouvée par les JO... Mo kreyol : Lakay = chez soi, à la maison. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+    "title": "L'actu Antilles & Monde du 11/12"
    }
   },
   "2026-12-12": {
@@ -28,8 +21,8 @@
    },
    "jeux": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/jeux.mp4",
-    "caption": "4 astuces pour mieux jouer a Loop Hero ! Quelle combinaison de terrain préfères-tu utiliser pour survivre le plus longtemps ? #jeuxvideo #astuces #gaming #tips",
-    "title": "Astuces : Loop Hero"
+    "caption": "4 astuces pour mieux jouer a God of War: Ragnarök ! Quelle est ta meilleure technique d'exploration dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
+    "title": "Astuces : God of War: Ragnarök"
    }
   },
   "2026-12-13": {
@@ -106,6 +99,13 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-20/mot_kreol.mp4",
     "caption": "Ti kou kreyol du jour : Mèsi=merci, Kouté=écouter, Gadé=regarder, Byen=bien. Tu en connaissais combien ? #creole #kreyol #guadeloupe #martinique #apprendrelecreole #antilles #gwada",
     "title": "Ti kou kreyol — Mèsi, Kouté..."
+   }
+  },
+  "2026-12-21": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-21/horoscope.mp4",
+    "caption": "Le classement astro du jour (21/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
    }
   }
  }
