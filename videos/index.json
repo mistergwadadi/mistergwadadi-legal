@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "days": {
-  "2026-12-12": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/horoscope.mp4",
-    "caption": "Le classement astro du jour (12/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "jeux": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-12/jeux.mp4",
-    "caption": "4 astuces pour mieux jouer a God of War: Ragnarök ! Quelle est ta meilleure technique d'exploration dans ce jeu ? #jeuxvideo #astuces #gaming #tips",
-    "title": "Astuces : God of War: Ragnarök"
-   }
-  },
   "2026-12-13": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-13/horoscope.mp4",
@@ -100,6 +88,13 @@
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-22/horoscope.mp4",
     "caption": "Le classement astro du jour (22/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   }
+  },
+  "2026-12-23": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-23/horoscope.mp4",
+    "caption": "Le classement astro du jour (23/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
    }
   }
