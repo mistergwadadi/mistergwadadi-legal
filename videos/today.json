@@ -1,10 +1,15 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "videos": {
   "horoscope": {
-   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-14/horoscope.mp4",
-   "caption": "Le classement astro du jour (14/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/horoscope.mp4",
+   "caption": "Le classement astro du jour (15/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
    "title": ""
+  },
+  "actu": {
+   "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/actu.mp4",
+   "caption": "L'actu Antilles & Monde du 15/12 : La crèche résiste en Martinique, Élections professionnelles Martinique, Gendarmes jugés Guadeloupe, Bioéthanol : Bruxelles menace les prix... Mo kreyol : Travay = travail. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+   "title": "L'actu Antilles & Monde du 15/12"
   }
  }
 }

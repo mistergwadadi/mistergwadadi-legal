@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "days": {
-  "2026-12-14": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-14/horoscope.mp4",
-    "caption": "Le classement astro du jour (14/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   }
-  },
   "2026-12-15": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/horoscope.mp4",
     "caption": "Le classement astro du jour (15/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   },
+   "actu": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/actu.mp4",
+    "caption": "L'actu Antilles & Monde du 15/12 : La crèche résiste en Martinique, Élections professionnelles Martinique, Gendarmes jugés Guadeloupe, Bioéthanol : Bruxelles menace les prix... Mo kreyol : Travay = travail. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
+    "title": "L'actu Antilles & Monde du 15/12"
    }
   },
   "2026-12-16": {
@@ -96,6 +94,13 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-24/manga.mp4",
     "caption": "L'histoire de The Mortifying Ordeal of Being Seen en 1 minute ! Qui pensez-vous que Kokoro ou Outarou tiendra le mieux dans cette bataille des regards ? #manga #mangatiktok #histoire #otaku",
     "title": "L'histoire de The Mortifying Ordeal of Being Seen"
+   }
+  },
+  "2026-12-25": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-25/horoscope.mp4",
+    "caption": "Le classement astro du jour (25/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
    }
   }
  }
