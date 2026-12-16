@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "days": {
-  "2026-12-15": {
-   "horoscope": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/horoscope.mp4",
-    "caption": "Le classement astro du jour (15/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
-    "title": ""
-   },
-   "actu": {
-    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-15/actu.mp4",
-    "caption": "L'actu Antilles & Monde du 15/12 : La crèche résiste en Martinique, Élections professionnelles Martinique, Gendarmes jugés Guadeloupe, Bioéthanol : Bruxelles menace les prix... Mo kreyol : Travay = travail. Sources : La 1ere, franceinfo. #guadeloupe #martinique #antilles #actu #france #monde #creole #971",
-    "title": "L'actu Antilles & Monde du 15/12"
-   }
-  },
   "2026-12-16": {
    "horoscope": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-16/horoscope.mp4",
@@ -28,8 +16,8 @@
    },
    "manga": {
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-17/manga.mp4",
-    "caption": "L'histoire de The Reborn Young Lord is an Assassin en 1 minute ! Pense-tu que le frère de Cyan finira par regretter sa trahison ? #manga #mangatiktok #histoire #otaku",
-    "title": "L'histoire de The Reborn Young Lord is an Assassin"
+    "caption": "L'histoire de The Shepherd Wizard en 1 minute ! Turan choisira-t-il d'accepter son destin ou restera-t-il dans l'ombre pour toujours ? #manga #mangatiktok #histoire #otaku",
+    "title": "L'histoire de The Shepherd Wizard"
    }
   },
   "2026-12-18": {
@@ -101,6 +89,18 @@
     "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-25/horoscope.mp4",
     "caption": "Le classement astro du jour (25/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
     "title": ""
+   }
+  },
+  "2026-12-26": {
+   "horoscope": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-26/horoscope.mp4",
+    "caption": "Le classement astro du jour (26/12) - genere par IA, pour le fun ! #horoscope #astrologie #zodiaque #topsignes",
+    "title": ""
+   },
+   "jeux": {
+    "url": "https://mistergwadadi.github.io/mistergwadadi-legal/videos/2026-12-26/jeux.mp4",
+    "caption": "4 astuces pour mieux jouer a A Plague Tale: Requiem ! Quel projectile préfères-tu utiliser pour survivre dans A Plague Tale ? #jeuxvideo #astuces #gaming #tips",
+    "title": "Astuces : A Plague Tale: Requiem"
    }
   }
  }
